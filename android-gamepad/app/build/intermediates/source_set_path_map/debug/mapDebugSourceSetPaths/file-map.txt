@@ -1,0 +1,49 @@
+dev.mobilegamepad.app-animation-core-release-0 C:\Users\sande\.gradle\caches\8.10.2\transforms\017987150930f7d4bd8f87cd96d748b9\transformed\animation-core-release\res
+dev.mobilegamepad.app-core-ktx-1.13.1-1 C:\Users\sande\.gradle\caches\8.10.2\transforms\04841c894e773a8ab1add7653bb42f4b\transformed\core-ktx-1.13.1\res
+dev.mobilegamepad.app-foundation-layout-release-2 C:\Users\sande\.gradle\caches\8.10.2\transforms\0689ec1be5fabb9504bb2278539e2702\transformed\foundation-layout-release\res
+dev.mobilegamepad.app-ui-unit-release-3 C:\Users\sande\.gradle\caches\8.10.2\transforms\0912df0dd27e31294e113516697cf132\transformed\ui-unit-release\res
+dev.mobilegamepad.app-startup-runtime-1.1.1-4 C:\Users\sande\.gradle\caches\8.10.2\transforms\0aa33e94589bf8109b0ea58a259021be\transformed\startup-runtime-1.1.1\res
+dev.mobilegamepad.app-ui-release-5 C:\Users\sande\.gradle\caches\8.10.2\transforms\0aa6b41aaec8e379481fb01ec4074b7f\transformed\ui-release\res
+dev.mobilegamepad.app-graphics-path-1.0.1-6 C:\Users\sande\.gradle\caches\8.10.2\transforms\1086d90dd5b49eabe0e46357cddd0aa5\transformed\graphics-path-1.0.1\res
+dev.mobilegamepad.app-zxing-android-embedded-4.3.0-7 C:\Users\sande\.gradle\caches\8.10.2\transforms\1fcfdffdc8fb7953a136fb0333082f55\transformed\zxing-android-embedded-4.3.0\res
+dev.mobilegamepad.app-core-1.13.1-8 C:\Users\sande\.gradle\caches\8.10.2\transforms\2413686ebe3c1e2e4805b632e27adaa0\transformed\core-1.13.1\res
+dev.mobilegamepad.app-customview-poolingcontainer-1.0.0-9 C:\Users\sande\.gradle\caches\8.10.2\transforms\2b43cb16ea3c0ed84ab7c0e58b9ab5ff\transformed\customview-poolingcontainer-1.0.0\res
+dev.mobilegamepad.app-material-release-10 C:\Users\sande\.gradle\caches\8.10.2\transforms\32a6f527c96d893fecfe0609c846a3d7\transformed\material-release\res
+dev.mobilegamepad.app-ui-tooling-release-11 C:\Users\sande\.gradle\caches\8.10.2\transforms\3561bf05d8a0836fc07baabd2742bdd7\transformed\ui-tooling-release\res
+dev.mobilegamepad.app-core-runtime-2.2.0-12 C:\Users\sande\.gradle\caches\8.10.2\transforms\3600839a11afeeed2b711c0bd1a1a916\transformed\core-runtime-2.2.0\res
+dev.mobilegamepad.app-ui-graphics-release-13 C:\Users\sande\.gradle\caches\8.10.2\transforms\3b5619749627116e2722cf2c6e2f0f7a\transformed\ui-graphics-release\res
+dev.mobilegamepad.app-lifecycle-runtime-compose-release-14 C:\Users\sande\.gradle\caches\8.10.2\transforms\45009581292421ff544092c9ee3b6099\transformed\lifecycle-runtime-compose-release\res
+dev.mobilegamepad.app-ui-tooling-preview-release-15 C:\Users\sande\.gradle\caches\8.10.2\transforms\46fcb209c6414daf3cc92d99554a11f4\transformed\ui-tooling-preview-release\res
+dev.mobilegamepad.app-ui-text-release-16 C:\Users\sande\.gradle\caches\8.10.2\transforms\4fd1d7bb7db6479d237f05df581db5e1\transformed\ui-text-release\res
+dev.mobilegamepad.app-material3-release-17 C:\Users\sande\.gradle\caches\8.10.2\transforms\5b41946772b87e6ef72c8ef190d9feb8\transformed\material3-release\res
+dev.mobilegamepad.app-ui-util-release-18 C:\Users\sande\.gradle\caches\8.10.2\transforms\5d043d787091bb6a4614e523154c1933\transformed\ui-util-release\res
+dev.mobilegamepad.app-lifecycle-runtime-release-19 C:\Users\sande\.gradle\caches\8.10.2\transforms\67af9a349e527ddd834a07fdaf773204\transformed\lifecycle-runtime-release\res
+dev.mobilegamepad.app-material-icons-core-release-20 C:\Users\sande\.gradle\caches\8.10.2\transforms\68fd186a31a680c80d2d843d5fbb6d53\transformed\material-icons-core-release\res
+dev.mobilegamepad.app-ui-tooling-data-release-21 C:\Users\sande\.gradle\caches\8.10.2\transforms\6a6d7d0552a488e92c666bf66acb063b\transformed\ui-tooling-data-release\res
+dev.mobilegamepad.app-activity-ktx-1.9.2-22 C:\Users\sande\.gradle\caches\8.10.2\transforms\81bf3bbd9dc13b351344c3c316778f83\transformed\activity-ktx-1.9.2\res
+dev.mobilegamepad.app-profileinstaller-1.3.1-23 C:\Users\sande\.gradle\caches\8.10.2\transforms\83a12bdf740a7fadb6913c4f108f54ca\transformed\profileinstaller-1.3.1\res
+dev.mobilegamepad.app-animation-release-24 C:\Users\sande\.gradle\caches\8.10.2\transforms\87115946283932b115f0ce86e09ff827\transformed\animation-release\res
+dev.mobilegamepad.app-foundation-release-25 C:\Users\sande\.gradle\caches\8.10.2\transforms\941b9996d1eff861217d7c91fb31daa3\transformed\foundation-release\res
+dev.mobilegamepad.app-runtime-release-26 C:\Users\sande\.gradle\caches\8.10.2\transforms\95ee8d447a6ab85a1c6f8973efe9987e\transformed\runtime-release\res
+dev.mobilegamepad.app-lifecycle-process-2.8.6-27 C:\Users\sande\.gradle\caches\8.10.2\transforms\9e6459d38ce47f4cfdece69b25048b9f\transformed\lifecycle-process-2.8.6\res
+dev.mobilegamepad.app-activity-1.9.2-28 C:\Users\sande\.gradle\caches\8.10.2\transforms\9f14c249a62c56e7e1b9a3137b082d96\transformed\activity-1.9.2\res
+dev.mobilegamepad.app-emoji2-1.3.0-29 C:\Users\sande\.gradle\caches\8.10.2\transforms\a160de2c74af674299cb3044b8a610ac\transformed\emoji2-1.3.0\res
+dev.mobilegamepad.app-lifecycle-livedata-core-2.8.6-30 C:\Users\sande\.gradle\caches\8.10.2\transforms\b085d538b074bf54a57d0fa9808c3402\transformed\lifecycle-livedata-core-2.8.6\res
+dev.mobilegamepad.app-lifecycle-viewmodel-ktx-2.8.6-31 C:\Users\sande\.gradle\caches\8.10.2\transforms\b35445fa34ce1025a6b3c2f4f359c54f\transformed\lifecycle-viewmodel-ktx-2.8.6\res
+dev.mobilegamepad.app-lifecycle-viewmodel-release-32 C:\Users\sande\.gradle\caches\8.10.2\transforms\bdc0b5a3b9b234ed101a54d330a4172c\transformed\lifecycle-viewmodel-release\res
+dev.mobilegamepad.app-savedstate-ktx-1.2.1-33 C:\Users\sande\.gradle\caches\8.10.2\transforms\d14fda98e51d828420cb7b720a7bdd11\transformed\savedstate-ktx-1.2.1\res
+dev.mobilegamepad.app-material-ripple-release-34 C:\Users\sande\.gradle\caches\8.10.2\transforms\d967e3cb52a285e8c33e2f40757bf607\transformed\material-ripple-release\res
+dev.mobilegamepad.app-runtime-saveable-release-35 C:\Users\sande\.gradle\caches\8.10.2\transforms\e8e872316810e85da763c733fabd34f4\transformed\runtime-saveable-release\res
+dev.mobilegamepad.app-savedstate-1.2.1-36 C:\Users\sande\.gradle\caches\8.10.2\transforms\ed365a9849133c73508e5786640509dc\transformed\savedstate-1.2.1\res
+dev.mobilegamepad.app-activity-compose-1.9.2-37 C:\Users\sande\.gradle\caches\8.10.2\transforms\f425b1f1bf4d385cae8f2349fb4f841b\transformed\activity-compose-1.9.2\res
+dev.mobilegamepad.app-annotation-experimental-1.4.1-38 C:\Users\sande\.gradle\caches\8.10.2\transforms\f5510b8e1e86ed68120664432081afb6\transformed\annotation-experimental-1.4.1\res
+dev.mobilegamepad.app-ui-geometry-release-39 C:\Users\sande\.gradle\caches\8.10.2\transforms\f89e25b0a4a4f29a454237a7454aff46\transformed\ui-geometry-release\res
+dev.mobilegamepad.app-lifecycle-viewmodel-savedstate-2.8.6-40 C:\Users\sande\.gradle\caches\8.10.2\transforms\fb5b83077e9aea78465501b8615523f6\transformed\lifecycle-viewmodel-savedstate-2.8.6\res
+dev.mobilegamepad.app-lifecycle-runtime-ktx-release-41 C:\Users\sande\.gradle\caches\8.10.2\transforms\fcd41c8dde794de5d2d59c807de4114f\transformed\lifecycle-runtime-ktx-release\res
+dev.mobilegamepad.app-pngs-42 C:\Users\sande\Desktop\mobile joystick\android-gamepad\app\build\generated\res\pngs\debug
+dev.mobilegamepad.app-resValues-43 C:\Users\sande\Desktop\mobile joystick\android-gamepad\app\build\generated\res\resValues\debug
+dev.mobilegamepad.app-packageDebugResources-44 C:\Users\sande\Desktop\mobile joystick\android-gamepad\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+dev.mobilegamepad.app-packageDebugResources-45 C:\Users\sande\Desktop\mobile joystick\android-gamepad\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+dev.mobilegamepad.app-debug-46 C:\Users\sande\Desktop\mobile joystick\android-gamepad\app\build\intermediates\merged_res\debug\mergeDebugResources
+dev.mobilegamepad.app-debug-47 C:\Users\sande\Desktop\mobile joystick\android-gamepad\app\src\debug\res
+dev.mobilegamepad.app-main-48 C:\Users\sande\Desktop\mobile joystick\android-gamepad\app\src\main\res
